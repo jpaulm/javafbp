@@ -17,7 +17,7 @@
   },
   "homepage": "https://github.com/jpaulm/javafbp",
   "dependencies": {
-    "snyk": "1.1309.1"
+    "snyk": "1.1310.0"
   },
    "snyk": true
 }
